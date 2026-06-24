@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_variant">#FFF7F7F7</color>
+    <color name="on_surface">#FF111827</color>
+    <color name="on_surface_muted">#FF6B7280</color>
+    <color name="accent">#FF0EA5E9</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green_bg">#4CAF50</color> <!-- material green -->
+    <color name="green_bg_light">#81C784</color> <!-- lighter green -->
+    <color name="toolbar_text">#FFFFFF</color> <!-- white text -->
+    <color name="icon_red">#F44336</color> <!-- material red -->
+
+
+</resources>
